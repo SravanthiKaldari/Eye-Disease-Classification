@@ -1,1 +1,1 @@
-# Eye-Disease-Classification
+# Eye_Disease_Classification
